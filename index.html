@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonali Beauty Parlor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a class="logo" href="#home">Sonali <span>Beauty Parlor</span></a>
+            <button type="button" class="menu-btn" id="menu-btn">Menu</button>
+            <nav>
+                <ul id="menu">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#booking">Booking</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- home -->
+        <section id="home">
+            <div class="container">
+                <h1>Look good. Feel even better.</h1>
+                <p>A women's beauty parlor.<br>Open every day, 11 AM to 7 PM.</p>
+                <a class="btn" href="#contact">Book an appointment</a>
+                <a class="btn btn-outline" href="#services">See services</a>
+            </div>
+        </section>
+
+        <div class="strip">
+            <ul class="container">
+                <li>Women only</li>
+                <li>10 services</li>
+                <li>Clean and hygienic</li>
+                <li>Bridal and party packages</li>
+            </ul>
+        </div>
+
+        <!-- about -->
+        <section id="about">
+            <div class="container about">
+                <div>
+                    <h2>About</h2>
+                    <p>Sonali Beauty Parlor opened a year ago as a friendly neighborhood space for women. We do everyday grooming, hair care, relaxing spa treatments and full bridal looks.</p>
+                    <p>Our approach is simple: listen to what you want, keep things hygienic, and make sure you leave happy.</p>
+                </div>
+                <div class="facts">
+                    <div class="fact"><h3>1 year</h3><p>of serving our area</p></div>
+                    <div class="fact"><h3>11 AM to 7 PM</h3><p>open every day</p></div>
+                    <div class="fact"><h3>Women only</h3><p>a comfortable space</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- services, cards are added from script.js -->
+        <section id="services">
+            <div class="container">
+                <h2>Our services</h2>
+                <p class="intro">Everything you need for skin, hair and special occasions. Message us for prices.</p>
+                <div class="grid" id="services-grid"></div>
+            </div>
+        </section>
+
+        <!-- products -->
+        <section id="products">
+            <div class="container">
+                <h2>Products we use</h2>
+                <p class="intro">Trusted Indian brands and skin-friendly basics for gentle, reliable results.</p>
+                <div class="grid">
+                    <div class="card"><span class="tag">Waxing</span><h3>Honey and aloe wax</h3><p>Soft wax with a soothing aloe finish. Gentle on sensitive skin.</p></div>
+                    <div class="card"><span class="tag">Threading</span><h3>Cotton thread and Patanjali Aloe Vera Gel</h3><p>Fresh thread for every client, then cooling aloe gel to calm the skin.</p></div>
+                    <div class="card"><span class="tag">Facials</span><h3>Lotus Professional</h3><p>Herbal facial kits for glow and deep cleansing, matched to your skin type.</p></div>
+                    <div class="card"><span class="tag">Clean-up</span><h3>O3+</h3><p>Skincare for brightening, hydrating and de-tan treatments.</p></div>
+                    <div class="card"><span class="tag">Herbal care</span><h3>Biotique</h3><p>Ayurvedic, plant-based skincare for natural ingredient lovers.</p></div>
+                    <div class="card"><span class="tag">Massage and spa</span><h3>Kama Ayurveda and Forest Essentials</h3><p>Ayurvedic massage oils and body care for a deeply relaxing session.</p></div>
+                    <div class="card"><span class="tag">Hair color and spa</span><h3>Streax Professional</h3><p>Color, shine and nourishing hair spa treatments.</p></div>
+                    <div class="card"><span class="tag">Makeup and nails</span><h3>Lakme and SUGAR</h3><p>Long-wear makeup and nail colors for bridal, party and everyday looks.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- booking steps -->
+        <section id="booking">
+            <div class="container">
+                <h2>How booking works</h2>
+                <p class="intro">Four easy steps. Walk-ins are welcome too if a slot is free.</p>
+                <ol class="grid steps">
+                    <li class="card"><h3>1. Choose</h3><p>Pick the services you want from the list above.</p></li>
+                    <li class="card"><h3>2. Message</h3><p>Send the form or WhatsApp us your day and time.</p></li>
+                    <li class="card"><h3>3. Confirm</h3><p>We confirm your slot, usually the same day.</p></li>
+                    <li class="card"><h3>4. Relax</h3><p>Arrive on time and enjoy your session.</p></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- reviews -->
+        <section id="reviews">
+            <div class="container">
+                <h2>What clients say</h2>
+                <p class="intro">Sample reviews for this project.</p>
+                <div class="grid">
+                    <div class="card quote"><p>"My facial left my skin glowing and the staff made me feel at ease."</p><span>Happy client, A.</span></div>
+                    <div class="card quote"><p>"Clean, calm and on time. My go-to place for waxing and threading."</p><span>Happy client, R.</span></div>
+                    <div class="card quote"><p>"They did my bridal makeup exactly the way I imagined it."</p><span>Happy client, S.</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- faq, answers open on click (script.js) -->
+        <section id="faq">
+            <div class="container">
+                <h2>Questions</h2>
+                <button type="button" class="faq-q">What are your timings?</button>
+                <p class="faq-a">We are open from 11 AM to 7 PM, every day.</p>
+                <button type="button" class="faq-q">Do I need an appointment?</button>
+                <p class="faq-a">Appointments are best, especially for bridal makeup and spa. Walk-ins are welcome when a slot is free.</p>
+                <button type="button" class="faq-q">Is the salon only for women?</button>
+                <p class="faq-a">Yes, Sonali Beauty Parlor is for women only.</p>
+                <button type="button" class="faq-q">How do I get prices?</button>
+                <p class="faq-a">Message us on WhatsApp or use the form below and we will share a price list.</p>
+            </div>
+        </section>
+
+        <!-- contact -->
+        <section id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <h2>Book your visit</h2>
+                    <p class="intro">Tell us what you need and when. We will confirm your slot.</p>
+                    <table>
+                        <thead>
+                            <tr><th>Day</th><th>Timings</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Monday</td><td>11 AM to 7 PM</td></tr>
+                            <tr><td>Tuesday</td><td>11 AM to 7 PM</td></tr>
+                            <tr><td>Wednesday</td><td>11 AM to 7 PM</td></tr>
+                            <tr><td>Thursday</td><td>11 AM to 7 PM</td></tr>
+                            <tr><td>Friday</td><td>11 AM to 7 PM</td></tr>
+                            <tr><td>Saturday</td><td>11 AM to 7 PM</td></tr>
+                            <tr><td>Sunday</td><td>11 AM to 7 PM</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <form action="#">
+                    <label for="name">Your name</label>
+                    <input class="box" type="text" id="name" name="name" maxlength="30">
+                    <label for="phone">Phone number (10 digits)</label>
+                    <input class="box" type="text" id="phone" name="phone" maxlength="10">
+                    <label for="email">Email (optional)</label>
+                    <input class="box" type="email" id="email" name="email">
+                    <label for="service">Service you want</label>
+                    <input class="box" type="text" id="service" name="service">
+                    <p>Preferred time</p>
+                    <label class="slot"><input type="radio" name="slot" value="morning"> Morning</label>
+                    <label class="slot"><input type="radio" name="slot" value="afternoon"> Afternoon</label>
+                    <label class="slot"><input type="radio" name="slot" value="evening"> Evening</label>
+                    <br>
+                    <button type="button" class="btn" id="send-btn">Send request</button>
+                    <p id="form-msg"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Sonali Beauty Parlor</p>
+    </footer>
+
+    <!-- dummy number, change it if you want -->
+    <a class="wa" href="https://wa.me/910000000000?text=Hi%20Sonali%20Beauty%20Parlor">WhatsApp</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
